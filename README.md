@@ -33,7 +33,7 @@ I also bring 4+ years of remote operations Support and VA experience - meaning I
 
 ## 🌍 About Me
 
-- 📍 Based in Nigeria — available across US, EU & African time zones
+- 📍 Based in Africa - available across US, EU & African time zones
 - 💼 Open to remote frontend roles and freelance projects
 - 🔗 Web3 background — I understand DeFi, DAOs, and dApp UX
 - 🤝 Also available as a Virtual Assistant & Operations Support professional
