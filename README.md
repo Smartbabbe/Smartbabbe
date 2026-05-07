@@ -1,4 +1,49 @@
-## Hi there 👋
+# Hi, I'm Esther Israel 👋
+
+Frontend Developer · Web3 UI Builder · Virtual Assistant
+
+I build responsive, accessible web applications and Web3 interfaces using React, TypeScript, and Tailwind CSS.
+I also bring 4+ years of remote operations Support and VA experience — meaning I understand both the technical and business sides of what I build.
+
+---
+
+## 🛠️ Tech Stack
+
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind-38BDF8?style=flat&logo=tailwind-css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Loanwise](your-live-link-here) | Fintech loan management platform | React · REST APIs · Tailwind |
+| [Maison Noir](your-live-link-here) | E-commerce product page | React · TypeScript · Tailwind |
+| [Zephyr](your-live-link-here) | Real-time weather app | React · TypeScript · OpenWeatherMap API |
+| [Bloggy](your-live-link-here) | Blog & news feed platform | React · TypeScript · Tailwind |
+
+---
+
+## 🌍 About Me
+
+- 📍 Based in Nigeria — available across US, EU & African time zones
+- 💼 Open to remote frontend roles and freelance projects
+- 🔗 Web3 background — I understand DeFi, DAOs, and dApp UX
+- 🤝 Also available as a Virtual Assistant & Ops Support professional
+
+---
+
+## 📫 Let's Connect
+
+- 🌐 Portfolio: [https://personal-portfolio-site-ten-rouge.vercel.app](https://personal-portfolio-site-ten-rouge.vercel.app)
+- 💼 LinkedIn: [linkedin.com/in/estheriokon](https://linkedin.com/in/estheriokon)
+- 🐦 Twitter/X: [@thesmarrtDev](https://twitter.com/thesmarrtDev)
+- 📩 Email: estherisrael036@gmail.com
 
 <!--
 **Smartbabbe/Smartbabbe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
