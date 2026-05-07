@@ -3,7 +3,7 @@
 Frontend Developer · Web3 UI Builder · Virtual Assistant
 
 I build responsive, accessible web applications and Web3 interfaces using React, TypeScript, and Tailwind CSS.
-I also bring 4+ years of remote operations Support and VA experience — meaning I understand both the technical and business sides of what I build.
+I also bring 4+ years of remote operations Support and VA experience - meaning I understand both the technical and business sides of what I build.
 
 ---
 
