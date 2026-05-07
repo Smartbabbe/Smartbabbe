@@ -22,10 +22,12 @@ I also bring 4+ years of remote operations Support and VA experience — meaning
 
 | Project | Description | Stack |
 |---|---|---|
-| [Loanwise](your-live-link-here) | Fintech loan management platform | React · REST APIs · Tailwind |
-| [Maison Noir](your-live-link-here) | E-commerce product page | React · TypeScript · Tailwind |
-| [Zephyr](your-live-link-here) | Real-time weather app | React · TypeScript · OpenWeatherMap API |
-| [Bloggy](your-live-link-here) | Blog & news feed platform | React · TypeScript · Tailwind |
+| [Loanwise](https://loanwise-b-team.vercel.app/dashboard/overview) | Fintech loan management platform | React · REST APIs · Tailwind |
+| [Maison Noir](https://maison-noir-luxury-fashion-e-commer.vercel.app/) | E-commerce product page | React · TypeScript · Tailwind |
+| [Zephyr](https://weather-app-kappa-ebon-71.vercel.app/) | Real-time weather app | React · TypeScript · OpenWeatherMap API |
+| [Bloggy](https://blog-app-flax-gamma.vercel.app/) | Blog & news feed platform | React · TypeScript · Tailwind |
+| [Taskly](https://task-management-app-ashen-psi.vercel.app/) | Task Management App | React · TypeScript · Tailwind · @hello-pangea/dnd |
+| [Umami House](https://restaurant-app-sand-nine.vercel.app/) | Korean Restaurant | React · TypeScript · Tailwind |
 
 ---
 
@@ -34,7 +36,7 @@ I also bring 4+ years of remote operations Support and VA experience — meaning
 - 📍 Based in Nigeria — available across US, EU & African time zones
 - 💼 Open to remote frontend roles and freelance projects
 - 🔗 Web3 background — I understand DeFi, DAOs, and dApp UX
-- 🤝 Also available as a Virtual Assistant & Ops Support professional
+- 🤝 Also available as a Virtual Assistant & Operations Support professional
 
 ---
 
@@ -42,7 +44,7 @@ I also bring 4+ years of remote operations Support and VA experience — meaning
 
 - 🌐 Portfolio: [https://personal-portfolio-site-ten-rouge.vercel.app](https://personal-portfolio-site-ten-rouge.vercel.app)
 - 💼 LinkedIn: [linkedin.com/in/estheriokon](https://linkedin.com/in/estheriokon)
-- 🐦 Twitter/X: [@thesmarrtDev](https://twitter.com/thesmarrtDev)
+- 🐦 Twitter/X: [@thesmarrtDev](https://twitter.com/thesmarrtEsther)
 - 📩 Email: estherisrael036@gmail.com
 
 <!--
