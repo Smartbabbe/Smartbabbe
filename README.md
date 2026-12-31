@@ -160,7 +160,7 @@ The redesigned portfolio will showcase my technical projects, professional exper
 
 **Status:** Currently in development.
 
-🔗 [Source Code](https://github.com/Smartbabbe/portfolio)
+🔗 [Source Code](https://github.com/Smartbabbe/portfolio)  |  [Live Demo](https://personal-portfolio-site-ten-rouge.vercel.app/)
 
 ---
 
@@ -194,9 +194,9 @@ A modern e-commerce application designed to recreate the experience of a premium
 - Checkout interactions
 - Responsive layouts
 
-**Engineering Focus:** Component architecture, , and user experience.
+**Engineering Focus:** Component architecture, state management, responsive design, and user experience.
 
-🔗 [Source Code](https://github.com/Smartbabbe/Maison-Noir) | https://maison-noir-luxury-fashion-e-commer.vercel.app/
+🔗 [Source Code](https://github.com/Smartbabbe/Maison-Noir) | [Live Demo](https://maison-noir-luxury-fashion-e-commer.vercel.app/)
 
 ---
 
@@ -217,7 +217,7 @@ A productivity-focused task management application designed to help users organi
 
 **Engineering Focus:** State management, interactive interfaces, and productivity workflows.
 
-🔗 [Source Code](https://github.com/Smartbabbe/task-management-app) | https://task-management-app-ashen-psi.vercel.app/
+🔗 [Source Code](https://github.com/Smartbabbe/task-management-app) | [Live Demo](https://task-management-app-ashen-psi.vercel.app/)
 
 ---
 
@@ -238,7 +238,7 @@ A responsive weather application that provides weather information through API i
 
 **Engineering Focus:** REST API integration, asynchronous data handling, and responsive UI development.
 
-🔗 [Source Code](https://github.com/Smartbabbe/weather-app) | https://weather-app-kappa-ebon-71.vercel.app/
+🔗 [Source Code](https://github.com/Smartbabbe/weather-app) | [Live Demo](https://weather-app-kappa-ebon-71.vercel.app/)
 
 ---
 
